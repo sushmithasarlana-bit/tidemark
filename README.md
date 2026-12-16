@@ -100,4 +100,4 @@ Deployment and the pre-flight checklist are in [`docs/RUNBOOK.md`](docs/RUNBOOK.
 
 ---
 
-Dashboard: <add after Vercel deploy>
+Dashboard: https://tidemark-dashboard-zeta.vercel.app
