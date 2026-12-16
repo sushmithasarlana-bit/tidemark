@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+.pytest_cache/
+node_modules/
+.next/
+dashboard/.env*
+!dashboard/.env.example
+*.tsbuildinfo
+.DS_Store
+tidemark.db
+.env.*
+!.env.example
+.claude/

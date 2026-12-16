@@ -1,0 +1,8 @@
+.venv
+dashboard
+tests
+docs
+scripts
+**/__pycache__
+.env
+*.db
